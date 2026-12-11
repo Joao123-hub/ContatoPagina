@@ -1,0 +1,13 @@
+PÁGINA DE CONTATO GERAL
+
+Esta pasta contém somente a página de contato, independente de qualquer portfólio individual.
+
+Estrutura:
+- contato.html
+- css/style.css
+- js/script.js
+- img/fundo.webp
+
+Abra contato.html no navegador.
+Os links de Início, Sobre o Grupo, Projetos e Galeria estão como destinos provisórios (#) para serem conectados às páginas gerais do grupo.
+O formulário abre o aplicativo de e-mail do visitante com os dados preenchidos; ele não envia mensagens a um servidor.
